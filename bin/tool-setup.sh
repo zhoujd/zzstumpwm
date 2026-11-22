@@ -14,7 +14,6 @@ APPS=(
     delta
     rsync
     peco
-    tig
     fd
 )
 for app in ${APPS[@]}; do
