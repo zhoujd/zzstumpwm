@@ -52,9 +52,6 @@ defdynamictitle on
 # enable 256 color term
 term screen-256color
 
-# scroll
-termcapinfo st*|rxvt* ti@:te@
-
 # remove evil keybindings. Do Not Want!
 bind ^G
 bind g
@@ -76,8 +73,8 @@ bind 0 select 10
 screen 1
 
 # hardstatus
-hardstatus off
-hardstatus string "%n %t"
+hardstatus alwayslastline
+hardstatus string "%{.g}%Lw %= %H"
 
 # windowlist
 windowlist string "%4n %t %h%=%f"
