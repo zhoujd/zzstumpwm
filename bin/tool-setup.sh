@@ -14,7 +14,6 @@ APPS=(
     delta
     rsync
     peco
-    fd
 )
 for app in ${APPS[@]}; do
     cp -vf $TOOL_ROOT/$app $TARGET
